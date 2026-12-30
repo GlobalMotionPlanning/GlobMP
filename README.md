@@ -44,7 +44,7 @@ applications/
 ## Install
 
 ```bash
-pip install -e .                 # numpy, scipy, torch, cvxpy, clarabel
+pip install -e ".[test]"         # numpy, scipy, torch, cvxpy, clarabel, pytest
 pip install -e .[baselines]      # ompl, drake, matplotlib: baselines and figures
 python -m pytest globmp/tests    # about 10 s on one CPU core
 ```
